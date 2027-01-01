@@ -50,7 +50,7 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.78.0",
+    "typescript-eslint": "8.79.0",
     "wrangler": "^4.158.0"
   },
   "packageManager": "pnpm@12.31.0"
